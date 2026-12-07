@@ -1,0 +1,23 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+.DS_Store
+.pytest_cache/
+*.log
+
+# Keep source data, licensed reports, private mappings and backups local.
+/data/*
+!/data/paper/
+
+# Publish accepted tables and figures; keep raw model responses local.
+/results/*
+!/results/v2/
+/results/v2/*
+!/results/v2/v1.1.1/
+/results/v2/v1.1.1/*
+!/results/v2/v1.1.1/empirical/
+!/results/v2/v1.1.1/evaluation/
+!/results/v2/v1.1.1/figures/

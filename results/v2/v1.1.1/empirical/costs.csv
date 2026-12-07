@@ -1,0 +1,4 @@
+﻿group,n,attempts,elapsed_sum_s,mean_s,prompt_tokens,completion_tokens,total_tokens_est,prompt_price_per_m,completion_price_per_m,estimated_cost
+all,2763,3185,4601.3791,1.6653561708288094,30176478,586667,30763145,,,
+invalid_output,160,480,855.3516,5.345947499999999,6074700,143506,6218206,,,
+ok,2603,2705,3746.0275,1.439119285439877,24101778,443161,24544939,,,

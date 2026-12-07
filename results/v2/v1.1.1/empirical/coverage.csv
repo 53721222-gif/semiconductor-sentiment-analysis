@@ -1,0 +1,4 @@
+﻿sample,total,ok,alpha_5,alpha_20,alpha_60,surprise_pct,miss,miss10,miss_size
+all,2763,2603,2603,2603,2603,2321,2321,2321,1593
+development,1339,1239,1233,1221,951,820,820,820,587
+strict_oos,1354,1298,1298,1298,1298,1157,1157,1157,789

@@ -1,0 +1,1 @@
+sections与passages逐项对应，operations指经营段、forecast指预测估值段、risk指风险提示、legal指疑似法律说明、other指其他。先查经营与预测，再核对风险段中的公司特定进展；剥离法律条款的情绪贡献。标签由程序定位，若文义与标签冲突以原文为准。

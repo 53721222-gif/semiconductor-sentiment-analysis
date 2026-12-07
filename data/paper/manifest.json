@@ -1,0 +1,10 @@
+{
+  "inputs": {
+    "C_events.csv": "0caa06deadd576a209ca3cd82c2796348a54767d8297aa29a3e80cf0de5cf539",
+    "B_predictions.jsonl": "c2221feba22e814c4ea7c0de129a777c7cab191ae2369724d3d8ef65742351cf"
+  },
+  "source_panel_sha256": "bc6c646c3219b244853ffdc27641ca2c9f34d7746d14eba9a434ea2ef3288d71",
+  "scoring_lock_sha256": "e64ead53051dce3500e852a501bcffe9f469c5bd129fe236ecaf4aaddaeb8810",
+  "n": 2763,
+  "n_ok": 2603
+}

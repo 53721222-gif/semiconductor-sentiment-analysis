@@ -1,0 +1,89 @@
+{
+  "type": "object",
+  "properties": {
+    "D1": {
+      "$ref": "#/$defs/dimension"
+    },
+    "D2": {
+      "$ref": "#/$defs/dimension"
+    },
+    "D3": {
+      "$ref": "#/$defs/dimension"
+    },
+    "D4": {
+      "$ref": "#/$defs/dimension"
+    },
+    "D5": {
+      "$ref": "#/$defs/dimension"
+    }
+  },
+  "required": [
+    "D1",
+    "D2",
+    "D3",
+    "D4",
+    "D5"
+  ],
+  "additionalProperties": false,
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$defs": {
+    "dimension": {
+      "type": "object",
+      "properties": {
+        "score": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 5
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "paragraph_id": {
+                "type": "string",
+                "pattern": "^P[0-9]{3,}$"
+              },
+              "quote": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "\\S"
+              }
+            },
+            "required": [
+              "paragraph_id",
+              "quote"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "score",
+        "evidence"
+      ],
+      "additionalProperties": false,
+      "if": {
+        "properties": {
+          "score": {
+            "const": 1
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "evidence": {
+            "maxItems": 0
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "evidence": {
+            "minItems": 1
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "seed": 42,
+  "cutoff": "2024-07-01",
+  "b_target": 120,
+  "b_per_year": 40,
+  "a_target_pairs": 15,
+  "a_relax_if_below_pairs": 10,
+  "case_alpha_max": -0.1,
+  "case_surprise_max": -0.1,
+  "control_alpha_min": -0.02,
+  "control_surprise_min": -0.05,
+  "min_abs_forecast": 1000000,
+  "max_actual_lead_days": 450,
+  "max_pair_actual_lead_difference_days": 45,
+  "match_tiers": [
+    {"tier": 0, "max_trade_day_gap": 10, "industry_level": 3},
+    {"tier": 1, "max_trade_day_gap": 20, "industry_level": 3},
+    {"tier": 2, "max_trade_day_gap": 20, "industry_level": 2}
+  ],
+  "scoring_lock_required_before_c_outcome_join": true
+}

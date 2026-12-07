@@ -1,0 +1,11 @@
+{
+  "version": "v0.1",
+  "schema_version": "v0.1",
+  "groups": {
+    "full": {"parts":["task","anchors","sections","noise","evidence"],"sections":true,"schema":"evidence"},
+    "b2_zero_shot": {"parts":["zero_shot"],"sections":false,"schema":"scores"},
+    "ablate_section": {"parts":["task","anchors","noise","evidence"],"sections":false,"schema":"evidence"},
+    "ablate_semantic": {"parts":["task","anchors","sections","evidence"],"sections":true,"schema":"evidence"},
+    "ablate_evidence": {"parts":["task","anchors","sections","noise"],"sections":true,"schema":"scores"}
+  }
+}

@@ -1,0 +1,15 @@
+# 数据采集与处理依赖（Python 3.10+，本地在 3.14.9 验证）
+requests>=2.31
+pandas>=2.0
+numpy>=1.24
+pymupdf>=1.24
+baostock>=0.8.9
+
+# 阶段 3，OpenAI 兼容端点通过 requests 调用
+python-dotenv>=1.0,<2
+jsonschema>=4.21,<5
+filelock>=3.13,<4
+matplotlib>=3.8,<4
+
+scipy>=1.13,<2
+statsmodels>=0.14,<1
